@@ -3,7 +3,7 @@ Welcome to the SkriptFolia wiki!
 > [!IMPORTANT]
 > Skript will not magically work on Folia without potential changes to your scripts.  
 > This should be heavily tested before ever putting on a production server.  
-> See [**SkBee' Folia Wiki**](https://github.com/ShaneBeee/SkBee/wiki/Folia) for more info regarding Skript + Folia
+> See [**SkBee's Folia Wiki**](https://github.com/ShaneBeee/SkBee/wiki/Folia) for more info regarding Skript + Folia
 
 # IMPORTANT THINGS:
 - The [periodical event](https://docs.skriptlang.org/events.html?search=#periodical) is going to cause you some pain.   
