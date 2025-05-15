@@ -1,7 +1,11 @@
 Welcome to the SkriptFolia wiki!
 
+> [!IMPORTANT]
+> Skript will not magically work on Folia without potential changes to your scripts.  
+> This should be heavily tested before ever putting on a production server
 ## Notable Changes:
 This version of Skript requires a little bit of extra work from Skripters to make sure your scripts will work:
 - The delay effect (ie: `wait 1 second`) will require more attention.   
 Please see [**Delay Effect Wiki**](https://github.com/ShaneBeee/SkriptFolia/wiki/Delay-Effect) for more info!
 - Because effect commands are used by a player/console, you may get errors when the executed code runs outside the region of said executor.
+
