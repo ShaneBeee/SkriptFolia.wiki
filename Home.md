@@ -8,6 +8,7 @@ Welcome to the SkriptFolia wiki!
 # IMPORTANT THINGS:
 - The [periodical event](https://docs.skriptlang.org/events.html?search=#periodical) is going to cause you some pain.   
 If you are looping players/blocks, you're going to need to use waits to ensure your code is executing in the right region[s].
+- Folia requires all teleports to be done async, thus `force teleport` will not work (This shouldn't affect most Skripters).
 
 # NOTABLE CHANGES:
 This version of Skript requires a little bit of extra work from Skripters to make sure your scripts will work:
