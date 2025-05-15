@@ -2,7 +2,9 @@ Welcome to the SkriptFolia wiki!
 
 > [!IMPORTANT]
 > Skript will not magically work on Folia without potential changes to your scripts.  
-> This should be heavily tested before ever putting on a production server
+> This should be heavily tested before ever putting on a production server.
+
+
 ## Notable Changes:
 This version of Skript requires a little bit of extra work from Skripters to make sure your scripts will work:
 - The delay effect (ie: `wait 1 second`) will require more attention.   
